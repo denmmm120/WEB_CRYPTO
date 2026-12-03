@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="CryptoTrack dashboard: portfolio balance, market watchlist and recent activity." />
+    <title data-i18n="meta.dashboardTitle">CryptoTrack — Dashboard</title>
+    <script>document.documentElement.classList.add('js');</script>
+    <script type="module" crossorigin src="./assets/app-Udmcukj6.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/app-BDSAf_nj.css">
+  </head>
+  <body class="page page--dashboard">
+    <a href="#main-content" class="skip-link" data-i18n="a11y.skipToContent">Skip to main content</a>
+
+<header class="header">
+  <a href="./index.html" class="header__logo" data-i18n="brand.name">CryptoTrack</a>
+
+  <button
+    type="button"
+    class="header__menu-toggle"
+    aria-expanded="false"
+    aria-controls="main-nav"
+    aria-label="Open navigation menu"
+    data-i18n-aria-label="nav.openMenu"
+  >
+    <span class="header__menu-icon" aria-hidden="true"></span>
+  </button>
+
+  <nav class="nav" id="main-nav" aria-label="Main navigation" data-i18n-aria-label="nav.mainLabel">
+    <ul class="nav__list">
+      
+      <li class="nav__item">
+        <a
+          href="./index.html"
+          class="nav__link nav__link--active"
+          aria-current="page"
+          data-i18n="nav.dashboard"
+        >Dashboard</a>
+      </li>
+      
+      <li class="nav__item">
+        <a
+          href="./assets.html"
+          class="nav__link"
+          
+          data-i18n="nav.assets"
+        >Assets</a>
+      </li>
+      
+      <li class="nav__item">
+        <a
+          href="./asset-details.html"
+          class="nav__link"
+          
+          data-i18n="nav.details"
+        >Asset Details</a>
+      </li>
+      
+      <li class="nav__item">
+        <a
+          href="./profile.html"
+          class="nav__link"
+          
+          data-i18n="nav.profile"
+        >Profile</a>
+      </li>
+      
+    </ul>
+  </nav>
+
+  <div class="header__actions">
+    <button type="button" class="btn btn--primary header__add-btn" data-i18n="btn.addTransaction">
+      + Add Transaction
+    </button>
+    <a href="./profile.html" class="header__avatar" aria-label="User profile: Denys Mokhyr" data-i18n-aria-label="header.profileLink">
+      <picture class="header__avatar-picture">
+        <source type="image/webp" srcset="./images/avatar-48.webp 1x, ./images/avatar-96.webp 2x" />
+        <img
+          class="header__avatar-img"
+          src="./images/avatar-48.png"
+          srcset="./images/avatar-48.png 1x, ./images/avatar-96.png 2x"
+          width="40"
+          height="40"
+          alt=""
+        />
+      </picture>
+    </a>
+  </div>
+</header>
+
+
+    <main class="main main--dashboard" id="main-content">
+      <h1 class="main__title visually-hidden" data-i18n="dashboard.title">Dashboard</h1>
+
+      <section class="portfolio-summary" aria-labelledby="portfolio-heading">
+        <h2 id="portfolio-heading" class="portfolio-summary__label" data-i18n="dashboard.totalBalance">Total Portfolio Balance</h2>
+        <p class="portfolio-summary__amount"><data value="124580.40">$124,580.40</data></p>
+        <p class="portfolio-summary__change portfolio-summary__change--positive">
+          +$4,210.15 (+3.48%)
+          <span class="portfolio-summary__period" data-i18n="dashboard.past24h">Past 24h</span>
+        </p>
+
+        <div class="portfolio-summary__actions">
+          <button type="button" class="btn btn--accent" data-i18n="btn.deposit">Deposit</button>
+          <button type="button" class="btn btn--outline" data-i18n="btn.withdraw">Withdraw</button>
+        </div>
+      </section>
+
+      <section class="watchlist" aria-labelledby="watchlist-heading">
+        <h2 id="watchlist-heading" class="section-title" data-i18n="dashboard.watchlist">Market Watchlist</h2>
+
+        <div class="watchlist__grid">
+          
+          <article class="crypto-card" itemscope itemtype="https://schema.org/Product">
+  <header class="crypto-card__header">
+    <picture class="crypto-card__logo">
+  <source type="image/webp" srcset="./images/btc-32.webp 1x, ./images/btc-64.webp 2x" />
+  <img
+    src="./images/btc-32.png"
+    srcset="./images/btc-32.png 1x, ./images/btc-64.png 2x"
+    width="32"
+    height="32"
+    alt=""
+    
+    loading="lazy"
+    decoding="async"
+  />
+</picture>
+
+    <link itemprop="image" href="./images/btc-128.png" />
+    <div class="crypto-card__meta">
+      <h3 class="crypto-card__title">
+        <a href="./asset-details.html?coin=btc" class="crypto-card__link" itemprop="url">
+          <span itemprop="name">Bitcoin</span>
+        </a>
+      </h3>
+      <p class="crypto-card__ticker" itemprop="sku">BTC</p>
+    </div>
+  </header>
+
+  <svg class="crypto-card__sparkline crypto-card__sparkline--positive" viewBox="0 0 70 24" width="70" height="24" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+    <polyline
+      class="crypto-card__sparkline-line"
+      points="0,22 10,18 20,20 30,12 40,14 50,6 60,9 70,4"
+      fill="none"
+      stroke="#10B981"
+      stroke-width="2"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+  </svg>
+
+  <div class="crypto-card__body" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+    <meta itemprop="priceCurrency" content="USD" />
+    <p class="crypto-card__price">
+      <data itemprop="price" value="64250.00">$64,250.00</data>
+    </p>
+    <p class="crypto-card__change crypto-card__change--positive">
+      <span class="visually-hidden" data-i18n="common.change24h">24h change:</span> +2.45%
+    </p>
+  </div>
+</article>
+
+          
+          <article class="crypto-card" itemscope itemtype="https://schema.org/Product">
+  <header class="crypto-card__header">
+    <picture class="crypto-card__logo">
+  <source type="image/webp" srcset="./images/eth-32.webp 1x, ./images/eth-64.webp 2x" />
+  <img
+    src="./images/eth-32.png"
+    srcset="./images/eth-32.png 1x, ./images/eth-64.png 2x"
+    width="32"
+    height="32"
+    alt=""
+    
+    loading="lazy"
+    decoding="async"
+  />
+</picture>
+
+    <link itemprop="image" href="./images/eth-128.png" />
+    <div class="crypto-card__meta">
+      <h3 class="crypto-card__title">
+        <a href="./asset-details.html?coin=eth" class="crypto-card__link" itemprop="url">
+          <span itemprop="name">Ethereum</span>
+        </a>
+      </h3>
+      <p class="crypto-card__ticker" itemprop="sku">ETH</p>
+    </div>
+  </header>
+
+  <svg class="crypto-card__sparkline crypto-card__sparkline--positive" viewBox="0 0 70 24" width="70" height="24" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+    <polyline
+      class="crypto-card__sparkline-line"
+      points="0,20 10,21 20,15 30,17 40,10 50,12 60,7 70,8"
+      fill="none"
+      stroke="#10B981"
+      stroke-width="2"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+  </svg>
+
+  <div class="crypto-card__body" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+    <meta itemprop="priceCurrency" content="USD" />
+    <p class="crypto-card__price">
+      <data itemprop="price" value="3480.20">$3,480.20</data>
+    </p>
+    <p class="crypto-card__change crypto-card__change--positive">
+      <span class="visually-hidden" data-i18n="common.change24h">24h change:</span> +1.80%
+    </p>
+  </div>
+</article>
+
+          
+          <article class="crypto-card" itemscope itemtype="https://schema.org/Product">
+  <header class="crypto-card__header">
+    <picture class="crypto-card__logo">
+  <source type="image/webp" srcset="./images/sol-32.webp 1x, ./images/sol-64.webp 2x" />
+  <img
+    src="./images/sol-32.png"
+    srcset="./images/sol-32.png 1x, ./images/sol-64.png 2x"
+    width="32"
+    height="32"
+    alt=""
+    
+    loading="lazy"
+    decoding="async"
+  />
+</picture>
+
+    <link itemprop="image" href="./images/sol-128.png" />
+    <div class="crypto-card__meta">
+      <h3 class="crypto-card__title">
+        <a href="./asset-details.html?coin=sol" class="crypto-card__link" itemprop="url">
+          <span itemprop="name">Solana</span>
+        </a>
+      </h3>
+      <p class="crypto-card__ticker" itemprop="sku">SOL</p>
+    </div>
+  </header>
+
+  <svg class="crypto-card__sparkline crypto-card__sparkline--negative" viewBox="0 0 70 24" width="70" height="24" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+    <polyline
+      class="crypto-card__sparkline-line"
+      points="0,6 10,8 20,5 30,12 40,10 50,16 60,15 70,20"
+      fill="none"
+      stroke="#EF4444"
+      stroke-width="2"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+  </svg>
+
+  <div class="crypto-card__body" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+    <meta itemprop="priceCurrency" content="USD" />
+    <p class="crypto-card__price">
+      <data itemprop="price" value="148.50">$148.50</data>
+    </p>
+    <p class="crypto-card__change crypto-card__change--negative">
+      <span class="visually-hidden" data-i18n="common.change24h">24h change:</span> -3.15%
+    </p>
+  </div>
+</article>
+
+          
+        </div>
+      </section>
+
+      <section class="activity" aria-labelledby="activity-heading">
+        <h2 id="activity-heading" class="section-title" data-i18n="dashboard.recentActivity">Recent Activity</h2>
+
+        <ul class="activity__list">
+          <li class="activity-item">
+            <span class="activity-item__icon activity-item__icon--buy" aria-hidden="true">↓</span>
+            <div class="activity-item__details">
+              <p class="activity-item__title"><strong data-i18n="activity.boughtBitcoin">Bought Bitcoin</strong></p>
+              <time class="activity-item__time" datetime="2026-10-08T14:32">Today, 14:32</time>
+            </div>
+            <div class="activity-item__values">
+              <p class="activity-item__crypto activity-item__crypto--positive">+0.05 BTC</p>
+              <p class="activity-item__fiat">+$3,212.50</p>
+            </div>
+          </li>
+
+          <li class="activity-item">
+            <span class="activity-item__icon activity-item__icon--sell" aria-hidden="true">↑</span>
+            <div class="activity-item__details">
+              <p class="activity-item__title"><strong data-i18n="activity.soldEthereum">Sold Ethereum</strong></p>
+              <time class="activity-item__time" datetime="2026-10-08T09:02">Today, 09:02</time>
+            </div>
+            <div class="activity-item__values">
+              <p class="activity-item__crypto activity-item__crypto--negative">-1.2 ETH</p>
+              <p class="activity-item__fiat">-$4,176.00</p>
+            </div>
+          </li>
+
+          <li class="activity-item">
+            <span class="activity-item__icon activity-item__icon--buy" aria-hidden="true">↓</span>
+            <div class="activity-item__details">
+              <p class="activity-item__title"><strong data-i18n="activity.boughtSolana">Bought Solana</strong></p>
+              <time class="activity-item__time" datetime="2026-10-07T20:06">Yesterday, 20:06</time>
+            </div>
+            <div class="activity-item__values">
+              <p class="activity-item__crypto activity-item__crypto--positive">+12.5 SOL</p>
+              <p class="activity-item__fiat">+$1,782.50</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="footer">
+  <div class="footer__container">
+    <p class="footer__copy">
+      <small>&copy; <time datetime="2026">2026</time> <span data-i18n="footer.copyright">CryptoTrack. All rights reserved.</span></small>
+    </p>
+
+    <ul class="footer__links">
+      <li class="footer__item">
+        <details class="footer__legal">
+          <summary class="footer__link" data-i18n="footer.privacy">Privacy Policy</summary>
+          <p class="footer__legal-text" data-i18n="footer.privacyText">
+            CryptoTrack is a demo portfolio tracker. Your data is stored locally and is never shared with third parties.
+          </p>
+        </details>
+      </li>
+      <li class="footer__item">
+        <details class="footer__legal">
+          <summary class="footer__link" data-i18n="footer.terms">Terms of Service</summary>
+          <p class="footer__legal-text" data-i18n="footer.termsText">
+            Prices are for demonstration only and are not financial advice. No real trades are executed.
+          </p>
+        </details>
+      </li>
+      <li class="footer__item">
+        <a href="mailto:support@cryptotrack.example" class="footer__link" data-i18n="footer.support">Support</a>
+      </li>
+    </ul>
+  </div>
+</footer>
+
+  </body>
+</html>

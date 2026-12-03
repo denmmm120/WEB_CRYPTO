@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="All crypto assets tracked by CryptoTrack: prices, 24h change, volume and market cap." />
+    <title data-i18n="meta.assetsTitle">CryptoTrack — Assets</title>
+    <script>document.documentElement.classList.add('js');</script>
+    <script type="module" crossorigin src="./assets/app-Udmcukj6.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/app-BDSAf_nj.css">
+  </head>
+  <body class="page page--assets">
+    <a href="#main-content" class="skip-link" data-i18n="a11y.skipToContent">Skip to main content</a>
+
+<header class="header">
+  <a href="./index.html" class="header__logo" data-i18n="brand.name">CryptoTrack</a>
+
+  <button
+    type="button"
+    class="header__menu-toggle"
+    aria-expanded="false"
+    aria-controls="main-nav"
+    aria-label="Open navigation menu"
+    data-i18n-aria-label="nav.openMenu"
+  >
+    <span class="header__menu-icon" aria-hidden="true"></span>
+  </button>
+
+  <nav class="nav" id="main-nav" aria-label="Main navigation" data-i18n-aria-label="nav.mainLabel">
+    <ul class="nav__list">
+      
+      <li class="nav__item">
+        <a
+          href="./index.html"
+          class="nav__link"
+          
+          data-i18n="nav.dashboard"
+        >Dashboard</a>
+      </li>
+      
+      <li class="nav__item">
+        <a
+          href="./assets.html"
+          class="nav__link nav__link--active"
+          aria-current="page"
+          data-i18n="nav.assets"
+        >Assets</a>
+      </li>
+      
+      <li class="nav__item">
+        <a
+          href="./asset-details.html"
+          class="nav__link"
+          
+          data-i18n="nav.details"
+        >Asset Details</a>
+      </li>
+      
+      <li class="nav__item">
+        <a
+          href="./profile.html"
+          class="nav__link"
+          
+          data-i18n="nav.profile"
+        >Profile</a>
+      </li>
+      
+    </ul>
+  </nav>
+
+  <div class="header__actions">
+    <button type="button" class="btn btn--primary header__add-btn" data-i18n="btn.addTransaction">
+      + Add Transaction
+    </button>
+    <a href="./profile.html" class="header__avatar" aria-label="User profile: Denys Mokhyr" data-i18n-aria-label="header.profileLink">
+      <picture class="header__avatar-picture">
+        <source type="image/webp" srcset="./images/avatar-48.webp 1x, ./images/avatar-96.webp 2x" />
+        <img
+          class="header__avatar-img"
+          src="./images/avatar-48.png"
+          srcset="./images/avatar-48.png 1x, ./images/avatar-96.png 2x"
+          width="40"
+          height="40"
+          alt=""
+        />
+      </picture>
+    </a>
+  </div>
+</header>
+
+
+    <main class="main" id="main-content">
+      <h1 class="main__title" data-i18n="assets.title">All Crypto Assets</h1>
+
+      <section class="assets-toolbar" aria-label="Search and filters" data-i18n-aria-label="assets.toolbarLabel">
+        <form class="search-form" role="search" action="./assets.html" method="get">
+          <label for="asset-search" class="search-form__label visually-hidden" data-i18n="assets.searchLabel">Search assets</label>
+          <input
+            type="search"
+            id="asset-search"
+            name="q"
+            class="search-form__input"
+            placeholder="Search by coin name or symbol..."
+            data-i18n-placeholder="assets.searchPlaceholder"
+            autocomplete="off"
+          />
+          <button type="submit" class="search-form__submit visually-hidden" data-i18n="btn.search">Search</button>
+        </form>
+
+        <div class="filter-group" role="group" aria-label="Filter by category" data-i18n-aria-label="assets.filterLabel">
+          <button type="button" class="filter-group__btn filter-group__btn--active" aria-pressed="true" data-filter="all" data-i18n="filter.all">All</button>
+          <button type="button" class="filter-group__btn" aria-pressed="false" data-filter="layer-1" data-i18n="filter.layer1">Layer 1</button>
+          <button type="button" class="filter-group__btn" aria-pressed="false" data-filter="defi" data-i18n="filter.defi">DeFi</button>
+          <button type="button" class="filter-group__btn" aria-pressed="false" data-filter="nft" data-i18n="filter.nft">NFT / Metaverse</button>
+        </div>
+      </section>
+
+      <section class="assets-market" aria-labelledby="assets-table-caption">
+        <table class="assets-table">
+          <caption id="assets-table-caption" class="assets-table__caption visually-hidden" data-i18n="assets.tableCaption">
+            Cryptocurrency market assets
+          </caption>
+
+          <thead class="assets-table__head">
+            <tr>
+              <th scope="col" class="assets-table__th">#</th>
+              <th scope="col" class="assets-table__th" data-i18n="table.asset">Asset</th>
+              <th scope="col" class="assets-table__th" data-i18n="table.price">Price</th>
+              <th scope="col" class="assets-table__th" data-i18n="table.change24h">24h Change</th>
+              <th scope="col" class="assets-table__th" data-i18n="table.volume24h">24h Volume</th>
+              <th scope="col" class="assets-table__th" data-i18n="table.marketCap">Market Cap</th>
+              <th scope="col" class="assets-table__th" data-i18n="table.action">Action</th>
+            </tr>
+          </thead>
+
+          <tbody class="assets-table__body">
+            
+            <tr class="assets-table__row" data-category="layer-1">
+              <td class="assets-table__td">1</td>
+              <th scope="row" class="assets-table__td assets-table__asset">
+                <picture class="assets-table__logo">
+  <source type="image/webp" srcset="./images/btc-32.webp 1x, ./images/btc-64.webp 2x" />
+  <img
+    src="./images/btc-32.png"
+    srcset="./images/btc-32.png 1x, ./images/btc-64.png 2x"
+    width="32"
+    height="32"
+    alt=""
+    
+    loading="lazy"
+    decoding="async"
+  />
+</picture>
+
+                <a href="./asset-details.html?coin=btc" class="assets-table__link">Bitcoin (BTC)</a>
+              </th>
+              <td class="assets-table__td"><data value="64250.00">$64,250.00</data></td>
+              <td class="assets-table__td assets-table__change assets-table__change--positive">+2.45%</td>
+              <td class="assets-table__td">$32.4B</td>
+              <td class="assets-table__td">$1.26T</td>
+              <td class="assets-table__td">
+                <button
+                  type="button"
+                  class="btn btn--primary btn--small"
+                  aria-label="Trade Bitcoin"
+                  data-i18n="btn.trade"
+                  data-i18n-aria-label="btn.tradeCoin"
+                  data-i18n-params='{"coin": "Bitcoin"}'
+                >Trade</button>
+              </td>
+            </tr>
+            
+            <tr class="assets-table__row" data-category="layer-1">
+              <td class="assets-table__td">2</td>
+              <th scope="row" class="assets-table__td assets-table__asset">
+                <picture class="assets-table__logo">
+  <source type="image/webp" srcset="./images/eth-32.webp 1x, ./images/eth-64.webp 2x" />
+  <img
+    src="./images/eth-32.png"
+    srcset="./images/eth-32.png 1x, ./images/eth-64.png 2x"
+    width="32"
+    height="32"
+    alt=""
+    
+    loading="lazy"
+    decoding="async"
+  />
+</picture>
+
+                <a href="./asset-details.html?coin=eth" class="assets-table__link">Ethereum (ETH)</a>
+              </th>
+              <td class="assets-table__td"><data value="3480.20">$3,480.20</data></td>
+              <td class="assets-table__td assets-table__change assets-table__change--positive">+1.80%</td>
+              <td class="assets-table__td">$15.1B</td>
+              <td class="assets-table__td">$418.2B</td>
+              <td class="assets-table__td">
+                <button
+                  type="button"
+                  class="btn btn--primary btn--small"
+                  aria-label="Trade Ethereum"
+                  data-i18n="btn.trade"
+                  data-i18n-aria-label="btn.tradeCoin"
+                  data-i18n-params='{"coin": "Ethereum"}'
+                >Trade</button>
+              </td>
+            </tr>
+            
+            <tr class="assets-table__row" data-category="layer-1">
+              <td class="assets-table__td">3</td>
+              <th scope="row" class="assets-table__td assets-table__asset">
+                <picture class="assets-table__logo">
+  <source type="image/webp" srcset="./images/sol-32.webp 1x, ./images/sol-64.webp 2x" />
+  <img
+    src="./images/sol-32.png"
+    srcset="./images/sol-32.png 1x, ./images/sol-64.png 2x"
+    width="32"
+    height="32"
+    alt=""
+    
+    loading="lazy"
+    decoding="async"
+  />
+</picture>
+
+                <a href="./asset-details.html?coin=sol" class="assets-table__link">Solana (SOL)</a>
+              </th>
+              <td class="assets-table__td"><data value="148.50">$148.50</data></td>
+              <td class="assets-table__td assets-table__change assets-table__change--negative">-3.15%</td>
+              <td class="assets-table__td">$2.9B</td>
+              <td class="assets-table__td">$68.7B</td>
+              <td class="assets-table__td">
+                <button
+                  type="button"
+                  class="btn btn--primary btn--small"
+                  aria-label="Trade Solana"
+                  data-i18n="btn.trade"
+                  data-i18n-aria-label="btn.tradeCoin"
+                  data-i18n-params='{"coin": "Solana"}'
+                >Trade</button>
+              </td>
+            </tr>
+            
+            <tr class="assets-table__row" data-category="defi">
+              <td class="assets-table__td">4</td>
+              <th scope="row" class="assets-table__td assets-table__asset">
+                <picture class="assets-table__logo">
+  <source type="image/webp" srcset="./images/uni-32.webp 1x, ./images/uni-64.webp 2x" />
+  <img
+    src="./images/uni-32.png"
+    srcset="./images/uni-32.png 1x, ./images/uni-64.png 2x"
+    width="32"
+    height="32"
+    alt=""
+    
+    loading="lazy"
+    decoding="async"
+  />
+</picture>
+
+                <a href="./asset-details.html?coin=uni" class="assets-table__link">Uniswap (UNI)</a>
+              </th>
+              <td class="assets-table__td"><data value="9.84">$9.84</data></td>
+              <td class="assets-table__td assets-table__change assets-table__change--positive">+0.92%</td>
+              <td class="assets-table__td">$214.6M</td>
+              <td class="assets-table__td">$5.9B</td>
+              <td class="assets-table__td">
+                <button
+                  type="button"
+                  class="btn btn--primary btn--small"
+                  aria-label="Trade Uniswap"
+                  data-i18n="btn.trade"
+                  data-i18n-aria-label="btn.tradeCoin"
+                  data-i18n-params='{"coin": "Uniswap"}'
+                >Trade</button>
+              </td>
+            </tr>
+            
+            <tr class="assets-table__row" data-category="nft">
+              <td class="assets-table__td">5</td>
+              <th scope="row" class="assets-table__td assets-table__asset">
+                <picture class="assets-table__logo">
+  <source type="image/webp" srcset="./images/mana-32.webp 1x, ./images/mana-64.webp 2x" />
+  <img
+    src="./images/mana-32.png"
+    srcset="./images/mana-32.png 1x, ./images/mana-64.png 2x"
+    width="32"
+    height="32"
+    alt=""
+    
+    loading="lazy"
+    decoding="async"
+  />
+</picture>
+
+                <a href="./asset-details.html?coin=mana" class="assets-table__link">Decentraland (MANA)</a>
+              </th>
+              <td class="assets-table__td"><data value="0.47">$0.47</data></td>
+              <td class="assets-table__td assets-table__change assets-table__change--negative">-1.24%</td>
+              <td class="assets-table__td">$58.3M</td>
+              <td class="assets-table__td">$903.5M</td>
+              <td class="assets-table__td">
+                <button
+                  type="button"
+                  class="btn btn--primary btn--small"
+                  aria-label="Trade Decentraland"
+                  data-i18n="btn.trade"
+                  data-i18n-aria-label="btn.tradeCoin"
+                  data-i18n-params='{"coin": "Decentraland"}'
+                >Trade</button>
+              </td>
+            </tr>
+            
+          </tbody>
+        </table>
+      </section>
+    </main>
+
+    <footer class="footer">
+  <div class="footer__container">
+    <p class="footer__copy">
+      <small>&copy; <time datetime="2026">2026</time> <span data-i18n="footer.copyright">CryptoTrack. All rights reserved.</span></small>
+    </p>
+
+    <ul class="footer__links">
+      <li class="footer__item">
+        <details class="footer__legal">
+          <summary class="footer__link" data-i18n="footer.privacy">Privacy Policy</summary>
+          <p class="footer__legal-text" data-i18n="footer.privacyText">
+            CryptoTrack is a demo portfolio tracker. Your data is stored locally and is never shared with third parties.
+          </p>
+        </details>
+      </li>
+      <li class="footer__item">
+        <details class="footer__legal">
+          <summary class="footer__link" data-i18n="footer.terms">Terms of Service</summary>
+          <p class="footer__legal-text" data-i18n="footer.termsText">
+            Prices are for demonstration only and are not financial advice. No real trades are executed.
+          </p>
+        </details>
+      </li>
+      <li class="footer__item">
+        <a href="mailto:support@cryptotrack.example" class="footer__link" data-i18n="footer.support">Support</a>
+      </li>
+    </ul>
+  </div>
+</footer>
+
+  </body>
+</html>
